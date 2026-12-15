@@ -1,6 +1,6 @@
 
 Name: libmodsecurity
-Version: 3.0.17
+Version: 3.0.18
 Release: 1%{?dist}
 Summary: A library that loads/interprets rules written in the ModSecurity SecRules
 Group: System/Libraries
@@ -35,7 +35,7 @@ BuildRequires: devtoolset-8-gcc devtoolset-8-gcc-c++
 
 # libinjection is supposed to be bundled (same as with mod_security 2.x)
 # See: https://github.com/libinjection/libinjection#embedding
-Provides: bundled(libinjection) = 4.0.0
+Provides: bundled(libinjection) = 4.0.3
 
 %description
 Libmodsecurity is one component of the ModSecurity v3 project.
@@ -107,6 +107,10 @@ find $RPM_BUILD_ROOT -name "*.la" -delete
 
 
 %changelog
+* Tue Dec 15 2026 Karl Johnson <karljohnson.it@gmail.com> 3.0.18-1
+- Bump to 3.0.18
+- Update bundled libinjection Provides to 4.0.3
+
 * Tue Oct 6 2026 Karl Johnson <karljohnson.it@gmail.com> 3.0.17-1
 - Bump to 3.0.17
 
